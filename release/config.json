@@ -1,0 +1,15 @@
+{
+  "ToggleKey": "F8",
+  "Mappings": [
+    {
+      "SourceKey": "D1",
+      "TargetKey": "D2",
+      "IntervalMs": 100
+    },
+    {
+      "SourceKey": "D3",
+      "TargetKey": "D4",
+      "IntervalMs": 100
+    }
+  ]
+}

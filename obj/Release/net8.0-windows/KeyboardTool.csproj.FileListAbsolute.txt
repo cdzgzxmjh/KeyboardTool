@@ -1,0 +1,12 @@
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.GeneratedMSBuildEditorConfig.editorconfig
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.AssemblyInfoInputs.cache
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.AssemblyInfo.cs
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.csproj.CoreCompileInputs.cache
+D:\workspace\keyboardTool\bin\Release\net8.0-windows\KeyboardTool.exe
+D:\workspace\keyboardTool\bin\Release\net8.0-windows\KeyboardTool.deps.json
+D:\workspace\keyboardTool\bin\Release\net8.0-windows\KeyboardTool.runtimeconfig.json
+D:\workspace\keyboardTool\bin\Release\net8.0-windows\KeyboardTool.dll
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.dll
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\refint\KeyboardTool.dll
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\KeyboardTool.genruntimeconfig.cache
+D:\workspace\keyboardTool\obj\Release\net8.0-windows\ref\KeyboardTool.dll
